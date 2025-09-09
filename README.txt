@@ -23,3 +23,6 @@
 
 👤 Author:
 Created by [Abdelaziz Sleem]
+
+
+download it from ./dist/main.py
